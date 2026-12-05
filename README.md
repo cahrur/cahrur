@@ -67,17 +67,11 @@ Founder of **Mudah Deal, Deal Tech, Deal Cloud, and DealPay**.
 
 ---
 
-## 📊 GitHub Statistics
-
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cahrur&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)](https://github.com/cahrur)
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=cahrur&theme=github-dark-blue&hide_border=true)](https://github.com/cahrur)
+## 📊 GitHub Statistics  <div align="center">  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=cahrur&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)](https://github.com/cahrur)  [![GitHub Streak](https://streak-stats.demolab.com?user=cahrur&theme=github-dark-blue&hide_border=true)](https://github.com/cahrur)  </div>
 
 </div>
-
-## 📈 Contribution Activity
 
 <div align="center">
 
