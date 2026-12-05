@@ -81,9 +81,7 @@ Founder of **Mudah Deal, Deal Tech, Deal Cloud, and DealPay**.
 
 <div align="center">
 
-[![Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=cahrur&theme=github-compact&hide_border=true&area=true)](https://github.com/cahrur)
-
-[Explore My Repositories](https://github.com/cahrur?tab=repositories)
+## 📈 Contribution Activity  <div align="center">  [![Contribution Activity](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=cahrur&theme=github-compact&hide_border=true&area=true)](https://github.com/cahrur)  [Explore My Repositories](https://github.com/cahrur?tab=repositories)  </div>
 
 </div>
 
